@@ -43,10 +43,4 @@ Un outil automatisé pour détecter et réparer les fichiers audio corrompus en 
 ./audio_repair.py ~/Musique --repair --backup-dir ~/backups
 ```
 
-## 📝 Licence
 
-[Ajoutez votre licence ici]
-
-## 🤝 Contribution
-
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
